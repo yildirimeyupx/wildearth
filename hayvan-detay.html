@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hayvan Detayı | Wild Earth</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="hayvanDetaySayfasi">
+
+  <header class="ust-menu">
+    <div class="kapsayici ust-menu-ic">
+      <a class="logo" href="index.html">
+        <img class="logo-resim" src="logo.png" alt="Wild Earth Logo">
+        <span>WILD EARTH</span>
+      </a>
+      <nav>
+        <ul class="menu-linkleri" id="menuLinkleri">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="belgeseller.html">Belgeseller</a></li>
+          <li><a href="hayvanlar.html" class="aktif">Hayvanlar Dünyası</a></li>
+          <li><a href="yasam-alanlari.html">Doğal Yaşam Alanları</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="menu-buton" id="menuButon" aria-label="Menü">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="detay-kapak" id="detayKapak" style="background-image: url('https://images.unsplash.com/photo-1589656966895-2f33e7653819?auto=format&fit=crop&w=1800&q=80');">
+      <div class="kapsayici detay-kapak-ic">
+        <div class="yol-cizgisi">
+          <a href="index.html">Ana Sayfa</a> › <a href="hayvanlar.html">Hayvanlar Dünyası</a> › <strong id="yolBaslik">Kutup Ayısı</strong>
+        </div>
+        <div class="etiket-satiri">
+          <span class="hap hap-altin" id="etiketKoruma">Hassas (VU)</span>
+          <span class="hap" id="etiketSinif">Memeliler</span>
+          <span class="hap" id="etiketBeslenme">Etobur</span>
+          <span class="hap" id="etiketYasam">Kutuplar</span>
+        </div>
+        <h1 id="detayBaslik">Kutup Ayısı</h1>
+        <p class="detay-aciklama" id="detayAciklama">Arktik deniz buzu üzerinde uzmanlaşmış, dondurucu soğuğa dayanıklı dünyanın en büyük kara etoburu.</p>
+        <a class="buton buton-altin" id="anaBelgeselButon" href="belgesel-detay.html?id=buzullarin-otesi">Belgeselde Gör: Buzulların Ötesi ▶</a>
+      </div>
+    </section>
+
+    <section class="bolum">
+      <div class="kapsayici iki-sutun">
+        <div class="metin-alani">
+          <h2>Türü ve Özellikleri</h2>
+          <p id="ozellikMetni">Kutup ayısı, yaşamının büyük bölümünü Kuzey Kutbu çevresindeki hareketli deniz buzu üzerinde geçirir. Kalın yağ tabakası ve su geçirmeyen yoğun kürkü sayesinde sıfırın altındaki sıcaklıklarda vücut ısısını korur.</p>
+          <h3>Beslenme Şekli</h3>
+          <p id="beslenmeMetni">Etobur bir türdür ve besin ihtiyacının büyük kısmını buzdaki nefes deliklerinde bekleyerek avladığı foklardan sağlar.</p>
+        </div>
+
+        <aside class="bilgi-kutusu">
+          <h3>IUCN Koruma Durumu</h3>
+          <div class="koruma-cubugu">
+            <div class="koruma-adim">LC</div>
+            <div class="koruma-adim">NT</div>
+            <div class="koruma-adim aktif">VU</div>
+            <div class="koruma-adim">EN</div>
+            <div class="koruma-adim">CR</div>
+          </div>
+          <div class="bilgi-satiri"><span>Durum</span><strong id="kunyeDurum">Hassas (VU)</strong></div>
+          <div class="bilgi-satiri"><span>Bilimsel Adı</span><strong id="kunyeBilimsel">Ursus maritimus</strong></div>
+          <div class="bilgi-satiri"><span>Sınıfı</span><strong id="kunyeSinif">Memeliler</strong></div>
+          <div class="bilgi-satiri"><span>Yaşam Alanı</span><a id="kunyeYasamLink" href="yasam-alani-detay.html?id=kutuplar" style="color: var(--altin); font-weight: 700;">Kutuplar →</a></div>
+          <div class="bilgi-satiri"><span>Ağırlık</span><strong id="kunyeAgirlik">350 – 600 kg</strong></div>
+          <div class="bilgi-satiri"><span>Ortalama Ömür</span><strong id="kunyeOmur">15 – 20 yıl</strong></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="bolum bolum-koyu">
+      <div class="kapsayici">
+        <div class="bolum-baslik">
+          <div>
+            <span class="ust-etiket">Adaptasyon</span>
+            <h2>Dikkat Çeken Özellikler</h2>
+          </div>
+        </div>
+        <div class="izgara-3" id="ozellikKartlari"></div>
+      </div>
+    </section>
+
+    <section class="bolum">
+      <div class="kapsayici">
+        <div class="bolum-baslik">
+          <div>
+            <span class="ust-etiket">İlgili Yapımlar</span>
+            <h2>Yer Aldığı Belgeseller</h2>
+          </div>
+        </div>
+        <div class="izgara-2" id="ilgiliBelgeseller"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="alt-bilgi">
+    <div class="kapsayici alt-bilgi-ic">
+      <a class="logo" href="index.html">
+        <img class="logo-resim" src="logo.png" alt="Wild Earth Logo">
+        <span>WILD EARTH</span>
+      </a>
+      <span>Doğayı keşfet, vahşi yaşamı tanı.</span>
+      <span>© 2026 Wild Earth</span>
+    </div>
+  </footer>
+
+  <script src="veriler.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

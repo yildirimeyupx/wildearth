@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hayvanlar Dünyası | Wild Earth</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="ust-menu">
+    <div class="kapsayici ust-menu-ic">
+      <a class="logo" href="index.html">
+        <img class="logo-resim" src="logo.png" alt="Wild Earth Logo">
+        <span>WILD EARTH</span>
+      </a>
+      <nav>
+        <ul class="menu-linkleri" id="menuLinkleri">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="belgeseller.html">Belgeseller</a></li>
+          <li><a href="hayvanlar.html" class="aktif">Hayvanlar Dünyası</a></li>
+          <li><a href="yasam-alanlari.html">Doğal Yaşam Alanları</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="menu-buton" id="menuButon" aria-label="Menü">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="kapsayici yol-cizgisi">
+      <a href="index.html">Ana Sayfa</a> › <strong>Hayvanlar Dünyası</strong>
+    </div>
+
+    <section class="sayfa-ust">
+      <div class="kapsayici">
+        <span class="ust-etiket">Tür Rehberi</span>
+        <h1>Hayvanlar Dünyası</h1>
+        <p>Belgesellerde yer alan hayvan türlerini sınıflarına göre filtreleyin ve koruma durumlarını inceleyin.</p>
+      </div>
+    </section>
+
+    <section class="bolum" style="padding-top: 12px;">
+      <div class="kapsayici">
+        <div class="filtre-cubugu">
+          <input type="text" class="arama-kutusu" id="aramaKutusu" placeholder="Hayvan türü veya yaşam alanı ara...">
+          <div class="filtre-butonlar">
+            <button type="button" class="filtre-buton aktif" data-filtre="tumu">Tümü</button>
+            <button type="button" class="filtre-buton" data-filtre="memeliler">Memeliler</button>
+            <button type="button" class="filtre-buton" data-filtre="kuslar">Kuşlar</button>
+            <button type="button" class="filtre-buton" data-filtre="deniz">Deniz Canlıları</button>
+            <button type="button" class="filtre-buton" data-filtre="surungenler">Sürüngenler</button>
+          </div>
+        </div>
+
+        <div class="izgara-3">
+          <a class="kart filtreli-kart" href="hayvan-detay.html?id=kutup-ayisi" data-kategori="memeliler">
+            <div class="kart-gorsel">
+              <img src="https://images.unsplash.com/photo-1589656966895-2f33e7653819?auto=format&fit=crop&w=900&q=80" alt="Kutup Ayısı">
+              <span class="rozet">Hassas (VU)</span>
+            </div>
+            <div class="kart-icerik">
+              <h3>Kutup Ayısı</h3>
+              <p>Arktik deniz buzu üzerinde yaşayan dünyanın en büyük kara etoburu.</p>
+              <div class="kart-alt">
+                <span>Kutuplar</span>
+                <span>Memeliler</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="kart filtreli-kart" href="hayvan-detay.html?id=aslan" data-kategori="memeliler">
+            <div class="kart-gorsel">
+              <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=900&q=80" alt="Afrika Aslanı">
+              <span class="rozet">Hassas (VU)</span>
+            </div>
+            <div class="kart-icerik">
+              <h3>Afrika Aslanı</h3>
+              <p>Açık savanlarda aile sürüleri halinde yaşayan güçlü yırtıcı.</p>
+              <div class="kart-alt">
+                <span>Savanlar</span>
+                <span>Memeliler</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="kart filtreli-kart" href="hayvan-detay.html?id=fil" data-kategori="memeliler">
+            <div class="kart-gorsel">
+              <img src="https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?auto=format&fit=crop&w=900&q=80" alt="Afrika Fili">
+              <span class="rozet">Tehlikede (EN)</span>
+            </div>
+            <div class="kart-icerik">
+              <h3>Afrika Savan Fili</h3>
+              <p>Güçlü hafızası ve sosyal sürü yapısıyla bilinen en büyük kara memelisi.</p>
+              <div class="kart-alt">
+                <span>Savanlar</span>
+                <span>Memeliler</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="kart filtreli-kart" href="hayvan-detay.html?id=jaguar" data-kategori="memeliler">
+            <div class="kart-gorsel">
+              <img src="https://images.unsplash.com/photo-1456926631375-92c8ce872def?auto=format&fit=crop&w=900&q=80" alt="Jaguar">
+              <span class="rozet">Tehdide Yakın (NT)</span>
+            </div>
+            <div class="kart-icerik">
+              <h3>Jaguar</h3>
+              <p>Amazon yağmur ormanlarının nehir kıyılarında yaşayan sessiz avcı.</p>
+              <div class="kart-alt">
+                <span>Tropikal Ormanlar</span>
+                <span>Memeliler</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="kart filtreli-kart" href="hayvan-detay.html?id=penguen" data-kategori="kuslar">
+            <div class="kart-gorsel">
+              <img src="https://images.unsplash.com/photo-1551986782-d0169b3f8fa7?auto=format&fit=crop&w=900&q=80" alt="İmparator Pengueni">
+              <span class="rozet">Tehdide Yakın (NT)</span>
+            </div>
+            <div class="kart-icerik">
+              <h3>İmparator Pengueni</h3>
+              <p>Antarktika kışına dayanabilen ve derin dalış yapan en büyük penguen türü.</p>
+              <div class="kart-alt">
+                <span>Kutuplar</span>
+                <span>Kuşlar</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="kart filtreli-kart" href="hayvan-detay.html?id=kartal" data-kategori="kuslar">
+            <div class="kart-gorsel">
+              <img src="https://images.unsplash.com/photo-1611689342806-0863700ce1e4?auto=format&fit=crop&w=900&q=80" alt="Kaya Kartalı">
+              <span class="rozet">Asgari Endişe (LC)</span>
+            </div>
+            <div class="kart-icerik">
+              <h3>Kaya Kartalı</h3>
+              <p>Keskin görüşü ve yüksek dalış hızıyla öne çıkan yırtıcı kuş.</p>
+              <div class="kart-alt">
+                <span>Tropikal Ormanlar ve Dağlar</span>
+                <span>Kuşlar</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="kart filtreli-kart" href="hayvan-detay.html?id=mavi-balina" data-kategori="deniz">
+            <div class="kart-gorsel">
+              <img src="https://images.unsplash.com/photo-1568430462989-44163eb1752f?auto=format&fit=crop&w=900&q=80" alt="Mavi Balina">
+              <span class="rozet">Tehlikede (EN)</span>
+            </div>
+            <div class="kart-icerik">
+              <h3>Mavi Balina</h3>
+              <p>Okyanuslar arasında binlerce kilometre göç eden dev deniz canlısı.</p>
+              <div class="kart-alt">
+                <span>Okyanuslar</span>
+                <span>Deniz Canlıları</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="kart filtreli-kart" href="hayvan-detay.html?id=dev-ahtapot" data-kategori="deniz">
+            <div class="kart-gorsel">
+              <img src="https://images.unsplash.com/photo-1545671913-b89ac1b4ac10?auto=format&fit=crop&w=900&q=80" alt="Pasifik Dev Ahtapotu">
+              <span class="rozet">Asgari Endişe (LC)</span>
+            </div>
+            <div class="kart-icerik">
+              <h3>Pasifik Dev Ahtapotu</h3>
+              <p>Derisindeki pigmentlerle anında renk değiştiren zeki deniz canlısı.</p>
+              <div class="kart-alt">
+                <span>Okyanuslar</span>
+                <span>Deniz Canlıları</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="kart filtreli-kart" href="hayvan-detay.html?id=deniz-kaplumbagasi" data-kategori="surungenler">
+            <div class="kart-gorsel">
+              <img src="https://images.unsplash.com/photo-1518467166778-b88f373ffec7?auto=format&fit=crop&w=900&q=80" alt="Deniz Kaplumbağası">
+              <span class="rozet">Tehlikede (EN)</span>
+            </div>
+            <div class="kart-icerik">
+              <h3>Yeşil Deniz Kaplumbağası</h3>
+              <p>Mercan resifleri ile doğduğu kumsallar arasında göç eden deniz sürüngeni.</p>
+              <div class="kart-alt">
+                <span>Okyanuslar</span>
+                <span>Sürüngenler</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="kart filtreli-kart" href="hayvan-detay.html?id=yesil-iguana" data-kategori="surungenler">
+            <div class="kart-gorsel">
+              <img src="https://images.unsplash.com/photo-1504450874802-0ba2bcd9b5ae?auto=format&fit=crop&w=900&q=80" alt="Yeşil İguana">
+              <span class="rozet">Asgari Endişe (LC)</span>
+            </div>
+            <div class="kart-icerik">
+              <h3>Yeşil İguana</h3>
+              <p>Tropikal yağmur ormanlarının ağaç kubbelerinde yaşayan otobur sürüngen.</p>
+              <div class="kart-alt">
+                <span>Tropikal Ormanlar</span>
+                <span>Sürüngenler</span>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <div class="bos-mesaj" id="bosMesaj">
+          <p>Aradığınız kriterlere uygun hayvan türü bulunamadı.</p>
+          <button type="button" class="buton buton-altin" id="filtreSifirla">Filtreleri Sıfırla</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="alt-bilgi">
+    <div class="kapsayici alt-bilgi-ic">
+      <a class="logo" href="index.html">
+        <img class="logo-resim" src="logo.png" alt="Wild Earth Logo">
+        <span>WILD EARTH</span>
+      </a>
+      <span>Doğayı keşfet, vahşi yaşamı tanı.</span>
+      <span>© 2026 Wild Earth</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

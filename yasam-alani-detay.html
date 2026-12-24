@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yaşam Alanı Detayı | Wild Earth</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="yasamDetaySayfasi">
+
+  <header class="ust-menu">
+    <div class="kapsayici ust-menu-ic">
+      <a class="logo" href="index.html">
+        <img class="logo-resim" src="logo.png" alt="Wild Earth Logo">
+        <span>WILD EARTH</span>
+      </a>
+      <nav>
+        <ul class="menu-linkleri" id="menuLinkleri">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="belgeseller.html">Belgeseller</a></li>
+          <li><a href="hayvanlar.html">Hayvanlar Dünyası</a></li>
+          <li><a href="yasam-alanlari.html" class="aktif">Doğal Yaşam Alanları</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="menu-buton" id="menuButon" aria-label="Menü">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="detay-kapak" id="detayKapak" style="background-image: url('https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1800&q=80');">
+      <div class="kapsayici detay-kapak-ic">
+        <div class="yol-cizgisi">
+          <a href="index.html">Ana Sayfa</a> › <a href="yasam-alanlari.html">Doğal Yaşam Alanları</a> › <strong id="yolBaslik">Okyanuslar</strong>
+        </div>
+        <div class="etiket-satiri">
+          <span class="hap hap-altin" id="etiketKusak">Küresel Deniz Kuşağı</span>
+          <span class="hap" id="etiketOran">%71 Yüzey</span>
+        </div>
+        <h1 id="detayBaslik">Okyanuslar</h1>
+        <p class="detay-aciklama" id="detayAciklama">Dünya yüzeyinin büyük bölümünü kaplayan, iklimi dengeleyen ve milyonlarca türe ev sahipliği yapan sualtı ekosistemi.</p>
+        <a class="buton buton-altin" href="#turler">Burada Yaşayanları Keşfet ↓</a>
+      </div>
+    </section>
+
+    <section class="bolum">
+      <div class="kapsayici iki-sutun">
+        <div class="metin-alani">
+          <h2 id="hakkindaBaslik">Okyanuslar Hakkında</h2>
+          <p id="paragraf1">Okyanuslar yeryüzündeki yaşamın temelidir; atmosferdeki oksijenin yarısından fazlasını üretir ve küresel akıntılar aracılığıyla dünya iklimini dengeler.</p>
+          <p id="paragraf2">Güneş ışığı alan sığ mercan resiflerinden tam karanlığın hâkim olduğu derin okyanus çukurlarına kadar her katman farklı canlı topluluklarını barındırır.</p>
+        </div>
+
+        <aside class="bilgi-kutusu">
+          <h3>Coğrafi Ölçek ve Bölge</h3>
+          <div class="bilgi-satiri">
+            <span id="sayi1Baslik">Dünya Yüzeyi Oranı</span>
+            <strong class="buyuk-istatistik" id="sayi1Deger">%71</strong>
+          </div>
+          <div class="bilgi-satiri">
+            <span id="sayi2Baslik">En Derin Nokta</span>
+            <strong class="buyuk-istatistik" id="sayi2Deger">~11 km</strong>
+          </div>
+          <div class="bilgi-satiri">
+            <span>Ana Bölgeler</span>
+            <strong id="bolgeBilgi">Pasifik, Atlantik, Hint, Güney, Arktik</strong>
+          </div>
+          <div class="bilgi-satiri">
+            <span>İklim ve Kuşak</span>
+            <strong id="iklimBilgi">0 m – 10.994 m (Mariana Çukuru)</strong>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="bolum bolum-koyu">
+      <div class="kapsayici">
+        <div class="bolum-baslik">
+          <div>
+            <span class="ust-etiket">Fiziksel Yapı</span>
+            <h2>İklim ve Coğrafi Özellikler</h2>
+          </div>
+        </div>
+        <div class="izgara-3" id="iklimKartlari"></div>
+      </div>
+    </section>
+
+    <section class="bolum" id="turler">
+      <div class="kapsayici">
+        <div class="bolum-baslik">
+          <div>
+            <span class="ust-etiket">Biyoçeşitlilik</span>
+            <h2>Burada Yaşayan Türler</h2>
+          </div>
+        </div>
+        <div class="izgara-3" id="yasamHayvanlari"></div>
+      </div>
+    </section>
+
+    <section class="bolum bolum-koyu">
+      <div class="kapsayici">
+        <div class="bolum-baslik">
+          <div>
+            <span class="ust-etiket">İlgili Yapımlar</span>
+            <h2>Burada Çekilen Belgeseller</h2>
+          </div>
+        </div>
+        <div class="izgara-2" id="yasamBelgeselleri"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="alt-bilgi">
+    <div class="kapsayici alt-bilgi-ic">
+      <a class="logo" href="index.html">
+        <img class="logo-resim" src="logo.png" alt="Wild Earth Logo">
+        <span>WILD EARTH</span>
+      </a>
+      <span>Doğayı keşfet, vahşi yaşamı tanı.</span>
+      <span>© 2026 Wild Earth</span>
+    </div>
+  </footer>
+
+  <script src="veriler.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

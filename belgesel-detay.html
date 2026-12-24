@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Belgesel Detayı | Wild Earth</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="belgeselDetaySayfasi">
+
+  <header class="ust-menu">
+    <div class="kapsayici ust-menu-ic">
+      <a class="logo" href="index.html">
+        <img class="logo-resim" src="logo.png" alt="Wild Earth Logo">
+        <span>WILD EARTH</span>
+      </a>
+      <nav>
+        <ul class="menu-linkleri" id="menuLinkleri">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="belgeseller.html" class="aktif">Belgeseller</a></li>
+          <li><a href="hayvanlar.html">Hayvanlar Dünyası</a></li>
+          <li><a href="yasam-alanlari.html">Doğal Yaşam Alanları</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="menu-buton" id="menuButon" aria-label="Menü">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="detay-kapak" id="detayKapak" style="background-image: url('https://images.unsplash.com/photo-1456926631375-92c8ce872def?auto=format&fit=crop&w=1800&q=80');">
+      <div class="kapsayici detay-kapak-ic">
+        <div class="yol-cizgisi">
+          <a href="index.html">Ana Sayfa</a> › <a href="belgeseller.html">Belgeseller</a> › <strong id="yolBaslik">Ormanın Kalbinde</strong>
+        </div>
+        <div class="etiket-satiri">
+          <span class="hap hap-altin">4K HDR</span>
+          <span class="hap" id="etiketKategori">Ormanlar</span>
+          <span class="hap" id="etiketSure">48 dk</span>
+          <span class="hap" id="etiketYil">2026</span>
+        </div>
+        <h1 id="detayBaslik">Ormanın Kalbinde</h1>
+        <p class="detay-aciklama" id="detayAciklama">Yağmur ormanlarının yoğun ağaç kubbeleri altında gizlenen sessiz avcıların ve vahşi doğanın sırrı.</p>
+        <button type="button" class="buton buton-altin" id="fragmanButon">Fragman Önizlemesi ▶</button>
+      </div>
+    </section>
+
+    <section class="bolum">
+      <div class="kapsayici iki-sutun">
+        <div class="metin-alani">
+          <h2>Belgesel Hakkında</h2>
+          <p id="paragraf1">Yeryüzündeki kara canlılarının yarısından fazlası tropikal yağmur ormanlarında yaşar. Bu belgesel, kırk metreyi aşan dev ağaç tepelerinden güneş ışığının çok az ulaştığı loş orman tabanına iniyor.</p>
+          <p id="paragraf2">Nehir kıyılarında sessizce avlanan jaguarları, yüksek dallarda kamufle olan yeşil iguanaları ve orman sınırında süzülen kaya kartallarını doğal ortamlarında takip ediyor.</p>
+        </div>
+
+        <aside class="bilgi-kutusu">
+          <h3>Yapım Künyesi</h3>
+          <div class="bilgi-satiri"><span>Süre</span><strong id="kunyeSure">48 dakika</strong></div>
+          <div class="bilgi-satiri"><span>Kategori</span><strong id="kunyeKategori">Ormanlar Belgeseli</strong></div>
+          <div class="bilgi-satiri"><span>Çekim Bölgesi</span><strong id="kunyeBolge">Amazon Havzası</strong></div>
+          <div class="bilgi-satiri"><span>Yayın Yılı</span><strong id="kunyeYil">2026</strong></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="bolum bolum-koyu">
+      <div class="kapsayici">
+        <div class="bolum-baslik">
+          <div>
+            <span class="ust-etiket">Galeri</span>
+            <h2>Belgeselden Kareler</h2>
+            <p>Fotoğrafları büyük görmek için üzerlerine tıklayın.</p>
+          </div>
+        </div>
+        <div class="izgara-3" id="galeriIzgara"></div>
+      </div>
+    </section>
+
+    <section class="bolum">
+      <div class="kapsayici">
+        <div class="bolum-baslik">
+          <div>
+            <span class="ust-etiket">İlgili Türler</span>
+            <h2>Bu Belgeseldeki Canlılar</h2>
+          </div>
+        </div>
+        <div class="izgara-3" id="ilgiliHayvanlar"></div>
+      </div>
+    </section>
+
+    <section class="bolum bolum-koyu">
+      <div class="kapsayici">
+        <div class="bolum-baslik">
+          <div>
+            <span class="ust-etiket">İlgili Coğrafya</span>
+            <h2>Çekim Yapılan Doğal Yaşam Alanı</h2>
+          </div>
+        </div>
+        <div class="yasam-tekli-sarici" id="ilgiliYasamAlani"></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="fragmanModal">
+    <div class="modal-icerik">
+      <div class="modal-ust">
+        <strong id="fragmanModalBaslik">Ormanın Kalbinde · Fragman Önizlemesi</strong>
+        <button type="button" class="modal-kapat" aria-label="Kapat">✕</button>
+      </div>
+      <div class="modal-govde">
+        <img id="fragmanModalResim" src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80" alt="Fragman görseli">
+        <div class="telif-notu">
+          Eğitim projesi kapsamında telif hakları nedeniyle tam belgesel videosu yer almamaktadır.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="gorselModal">
+    <div class="modal-icerik">
+      <div class="modal-ust">
+        <strong>Belgesel Karesi</strong>
+        <button type="button" class="modal-kapat" aria-label="Kapat">✕</button>
+      </div>
+      <div class="modal-govde">
+        <img id="gorselModalResim" src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80" alt="Büyük görsel">
+      </div>
+    </div>
+  </div>
+
+  <footer class="alt-bilgi">
+    <div class="kapsayici alt-bilgi-ic">
+      <a class="logo" href="index.html">
+        <img class="logo-resim" src="logo.png" alt="Wild Earth Logo">
+        <span>WILD EARTH</span>
+      </a>
+      <span>Doğayı keşfet, vahşi yaşamı tanı.</span>
+      <span>© 2026 Wild Earth</span>
+    </div>
+  </footer>
+
+  <script src="veriler.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Belgeseller | Wild Earth</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="ust-menu">
+    <div class="kapsayici ust-menu-ic">
+      <a class="logo" href="index.html">
+        <img class="logo-resim" src="logo.png" alt="Wild Earth Logo">
+        <span>WILD EARTH</span>
+      </a>
+      <nav>
+        <ul class="menu-linkleri" id="menuLinkleri">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="belgeseller.html" class="aktif">Belgeseller</a></li>
+          <li><a href="hayvanlar.html">Hayvanlar Dünyası</a></li>
+          <li><a href="yasam-alanlari.html">Doğal Yaşam Alanları</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="menu-buton" id="menuButon" aria-label="Menü">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="kapsayici yol-cizgisi">
+      <a href="index.html">Ana Sayfa</a> › <strong>Belgeseller</strong>
+    </div>
+
+    <section class="sayfa-ust">
+      <div class="kapsayici">
+        <span class="ust-etiket">İzleme Kataloğu</span>
+        <h1>Belgeseller</h1>
+        <p>Doğayı ve vahşi yaşamı anlatan belgeselleri yaşam alanına göre filtreleyebilir veya arayabilirsiniz.</p>
+      </div>
+    </section>
+
+    <section class="bolum" style="padding-top: 12px;">
+      <div class="kapsayici">
+        <div class="filtre-cubugu">
+          <input type="text" class="arama-kutusu" id="aramaKutusu" placeholder="Belgesel ara...">
+          <div class="filtre-butonlar">
+            <button type="button" class="filtre-buton aktif" data-filtre="tumu">Tümü</button>
+            <button type="button" class="filtre-buton" data-filtre="okyanuslar">Okyanuslar</button>
+            <button type="button" class="filtre-buton" data-filtre="savanlar">Savanlar</button>
+            <button type="button" class="filtre-buton" data-filtre="ormanlar">Ormanlar</button>
+            <button type="button" class="filtre-buton" data-filtre="kutuplar">Kutuplar</button>
+          </div>
+        </div>
+
+        <div class="izgara-3">
+          <a class="kart filtreli-kart" href="belgesel-detay.html?id=mavi-derinlikler" data-kategori="okyanuslar">
+            <div class="kart-gorsel">
+              <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=80" alt="Mavi Derinlikler">
+              <span class="rozet">Okyanuslar</span>
+            </div>
+            <div class="kart-icerik">
+              <h3>Mavi Derinlikler</h3>
+              <p>Okyanusların karanlık derinliklerindeki gizemli yaşama doğru bir yolculuk.</p>
+              <div class="kart-alt">
+                <span>Pasifik Okyanusu</span>
+                <span>52 dk</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="kart filtreli-kart" href="belgesel-detay.html?id=savanin-krallari" data-kategori="savanlar">
+            <div class="kart-gorsel">
+              <img src="https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?auto=format&fit=crop&w=900&q=80" alt="Savanın Kralları">
+              <span class="rozet">Savanlar</span>
+            </div>
+            <div class="kart-icerik">
+              <h3>Savanın Kralları</h3>
+              <p>Afrika savanlarında büyük göç ve yırtıcıların hayatta kalma dengesi.</p>
+              <div class="kart-alt">
+                <span>Serengeti</span>
+                <span>58 dk</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="kart filtreli-kart" href="belgesel-detay.html?id=ormanin-kalbinde" data-kategori="ormanlar">
+            <div class="kart-gorsel">
+              <img src="https://images.unsplash.com/photo-1456926631375-92c8ce872def?auto=format&fit=crop&w=900&q=80" alt="Ormanın Kalbinde">
+              <span class="rozet">Ormanlar</span>
+            </div>
+            <div class="kart-icerik">
+              <h3>Ormanın Kalbinde</h3>
+              <p>Yağmur ormanlarının yoğun ağaç örtüsü altında süren yaşam mücadelesi.</p>
+              <div class="kart-alt">
+                <span>Amazon Havzası</span>
+                <span>48 dk</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="kart filtreli-kart" href="belgesel-detay.html?id=buzullarin-otesi" data-kategori="kutuplar">
+            <div class="kart-gorsel">
+              <img src="https://images.unsplash.com/photo-1589656966895-2f33e7653819?auto=format&fit=crop&w=900&q=80" alt="Buzulların Ötesi">
+              <span class="rozet">Kutuplar</span>
+            </div>
+            <div class="kart-icerik">
+              <h3>Buzulların Ötesi</h3>
+              <p>Dondurucu coğrafyalarda deniz buzu üzerinde hayatta kalmanın hikâyesi.</p>
+              <div class="kart-alt">
+                <span>Arktik Bölgesi</span>
+                <span>55 dk</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="kart filtreli-kart" href="belgesel-detay.html?id=mercan-ruyasi" data-kategori="okyanuslar">
+            <div class="kart-gorsel">
+              <img src="https://images.unsplash.com/photo-1546026423-cc4642628d2b?auto=format&fit=crop&w=900&q=80" alt="Mercan Rüyası">
+              <span class="rozet">Okyanuslar</span>
+            </div>
+            <div class="kart-icerik">
+              <h3>Mercan Rüyası</h3>
+              <p>Sualtı şehri mercan resiflerinin renkli yapısı ve sakinleri.</p>
+              <div class="kart-alt">
+                <span>Büyük Set Resifi</span>
+                <span>47 dk</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="kart filtreli-kart" href="belgesel-detay.html?id=kutup-geceleri" data-kategori="kutuplar">
+            <div class="kart-gorsel">
+              <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=900&q=80" alt="Kutup Geceleri">
+              <span class="rozet">Kutuplar</span>
+            </div>
+            <div class="kart-icerik">
+              <h3>Kutup Geceleri</h3>
+              <p>Kuzey ışıkları altında aylar süren karanlıkta yaşayan canlılar.</p>
+              <div class="kart-alt">
+                <span>Kuzey Kutbu</span>
+                <span>51 dk</span>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <div class="bos-mesaj" id="bosMesaj">
+          <p>Aradığınız kriterlere uygun belgesel bulunamadı.</p>
+          <button type="button" class="buton buton-altin" id="filtreSifirla">Filtreleri Sıfırla</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="alt-bilgi">
+    <div class="kapsayici alt-bilgi-ic">
+      <a class="logo" href="index.html">
+        <img class="logo-resim" src="logo.png" alt="Wild Earth Logo">
+        <span>WILD EARTH</span>
+      </a>
+      <span>Doğayı keşfet, vahşi yaşamı tanı.</span>
+      <span>© 2026 Wild Earth</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
